@@ -42,16 +42,16 @@
 - 강점: 높은 교사 근속연수, 발표·놀이 중심 표현 교육, 2018년부터 이어 온 탄소중립 실천과 안전교육
 
 ## 페이지
-- 홈: https://saebit-kids.netlify.app/
-- 새빛 소개: https://saebit-kids.netlify.app/about.html
-- 원장 인사: https://saebit-kids.netlify.app/greeting.html
-- 교육 프로그램: https://saebit-kids.netlify.app/programs.html
-- 발표교실: https://saebit-kids.netlify.app/program-speech.html
-- 오감활동: https://saebit-kids.netlify.app/program-senses.html
-- 숲체험: https://saebit-kids.netlify.app/program-forest.html
-- 환경교육: https://saebit-kids.netlify.app/program-eco.html
-- 하루 일과: https://saebit-kids.netlify.app/daily.html
-- 입학 안내: https://saebit-kids.netlify.app/admission.html
-- 갤러리: https://saebit-kids.netlify.app/gallery.html
-- 자주 묻는 질문: https://saebit-kids.netlify.app/faq.html
-- 오시는 길: https://saebit-kids.netlify.app/contact.html
+- 홈: https://snflwns9673-byte.github.io/saebit-kids/
+- 새빛 소개: https://snflwns9673-byte.github.io/saebit-kids/about.html
+- 원장 인사: https://snflwns9673-byte.github.io/saebit-kids/greeting.html
+- 교육 프로그램: https://snflwns9673-byte.github.io/saebit-kids/programs.html
+- 발표교실: https://snflwns9673-byte.github.io/saebit-kids/program-speech.html
+- 오감활동: https://snflwns9673-byte.github.io/saebit-kids/program-senses.html
+- 숲체험: https://snflwns9673-byte.github.io/saebit-kids/program-forest.html
+- 환경교육: https://snflwns9673-byte.github.io/saebit-kids/program-eco.html
+- 하루 일과: https://snflwns9673-byte.github.io/saebit-kids/daily.html
+- 입학 안내: https://snflwns9673-byte.github.io/saebit-kids/admission.html
+- 갤러리: https://snflwns9673-byte.github.io/saebit-kids/gallery.html
+- 자주 묻는 질문: https://snflwns9673-byte.github.io/saebit-kids/faq.html
+- 오시는 길: https://snflwns9673-byte.github.io/saebit-kids/contact.html

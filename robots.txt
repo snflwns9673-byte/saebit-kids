@@ -27,4 +27,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://saebit-kids.netlify.app/sitemap.xml
+Sitemap: https://snflwns9673-byte.github.io/saebit-kids/sitemap.xml
